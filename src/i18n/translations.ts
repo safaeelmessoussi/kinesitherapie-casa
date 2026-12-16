@@ -288,7 +288,7 @@ export const translations: Record<Lang, Translation> = {
         {
           question: 'Combien de temps dure une séance ?',
           answer:
-            'Une séance dure en général entre 30 et 45 minutes. Le premier rendez-vous est un peu plus long, car il comprend un bilan complet et la définition de vos objectifs.',
+            'Comptez à partir de 45 minutes par séance. Le premier rendez-vous est un peu plus long, car il comprend un bilan complet et la définition de vos objectifs.',
         },
         {
           question: 'Comment prendre rendez-vous ?',
@@ -503,7 +503,7 @@ export const translations: Record<Lang, Translation> = {
         {
           question: 'How long does a session last?',
           answer:
-            'A session usually lasts 30 to 45 minutes. The first appointment is a little longer, as it includes a full assessment and setting your goals.',
+            'Sessions last from 45 minutes. The first appointment is a little longer, as it includes a full assessment and setting your goals.',
         },
         {
           question: 'How do I book an appointment?',
@@ -718,7 +718,7 @@ export const translations: Record<Lang, Translation> = {
         {
           question: 'كم تدوم الجلسة؟',
           answer:
-            'تدوم الجلسة عادة بين 30 و45 دقيقة. الموعد الأول أطول قليلًا لأنه يتضمن تشخيصًا كاملًا وتحديد أهدافك.',
+            'تدوم الجلسة ابتداءً من 45 دقيقة. الموعد الأول أطول قليلًا لأنه يتضمن تشخيصًا كاملًا وتحديد أهدافك.',
         },
         {
           question: 'كيف أحجز موعدًا؟',
@@ -932,7 +932,7 @@ export const translations: Record<Lang, Translation> = {
         {
           question: 'ⵎⵏⵛⴽ ⵜⵜⵇⵇⵉⵎ ⵜⵖⵉⵎⵉⵜ?',
           answer:
-            'ⵜⵜⵇⵇⵉⵎ ⵜⵖⵉⵎⵉⵜ ⵙ ⵓⵎⴰⵜⴰ ⴳⵔ 30 ⴷ 45 ⵏ ⵜⵓⵙⴷⵉⴷⵜ. ⴰⵎⵙⴰⴳⴰⵔ ⴰⵎⵣⵡⴰⵔⵓ ⵉⵖⵣⵣⵉⴼ ⵛⵡⵉⵢ, ⴰⵛⴽⵓ ⵢⵓⵎⴰ ⴰⵙⵙⵜⴳ ⵉⵙⵎⴷⵏ ⴷ ⵓⵙⵔⵓⵙ ⵏ ⵉⵡⵜⵜⴰⵙⵏ ⵏⵏⴽ.',
+            'ⵜⵜⵇⵇⵉⵎ ⵜⵖⵉⵎⵉⵜ ⵙ ⵓⵎⴰⵜⴰ ⵙⴳ 45 ⵏ ⵜⵓⵙⴷⵉⴷⵜ ⴷ ⵓⴳⴳⴰⵔ. ⴰⵎⵙⴰⴳⴰⵔ ⴰⵎⵣⵡⴰⵔⵓ ⵉⵖⵣⵣⵉⴼ ⵛⵡⵉⵢ, ⴰⵛⴽⵓ ⵢⵓⵎⴰ ⴰⵙⵙⵜⴳ ⵉⵙⵎⴷⵏ ⴷ ⵓⵙⵔⵓⵙ ⵏ ⵉⵡⵜⵜⴰⵙⵏ ⵏⵏⴽ.',
         },
         {
           question: 'ⵎⴰⵎⴽ ⴰⴷ ⴰⵡⵉⵖ ⴰⵎⵙⴰⴳⴰⵔ?',
